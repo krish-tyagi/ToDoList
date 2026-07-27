@@ -26,3 +26,49 @@ A simple and responsive **To-Do List** web application built using **Node.js**, 
 * **Delete:** Remove a task from the database.
 
 This project was built to practice backend development concepts, including routing, middleware, template rendering with EJS, MongoDB integration, and implementing CRUD operations using Express.js.
+
+## 🚀 Run the Project Locally
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/krish-tyagi/ToDoList.git
+cd ToDoList
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Create an Environment File
+
+Create a `.env` file in the project root and add:
+
+```env
+MONGODB_URI=your_mongodb_connection_string
+```
+
+
+### 4. Start the Server
+
+```bash
+npm start
+```
+
+or, if you're using Nodemon:
+
+```bash
+npm run dev
+```
+
+### 5. Open in Browser
+
+Visit:
+
+```
+http://localhost:3000
+```
+
+Your To-Do List application should now be running locally.
