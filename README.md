@@ -72,3 +72,12 @@ http://localhost:3000
 ```
 
 Your To-Do List application should now be running locally.
+
+## App View
+
+<img width="1918" height="910" alt="Screenshot 2026-08-09 165248" src="https://github.com/user-attachments/assets/30c47ab9-df87-4081-b389-7eacd4eb4c92" />
+
+<img width="1915" height="907" alt="Screenshot 2026-08-09 165305" src="https://github.com/user-attachments/assets/479acf0a-6da9-4e10-b8e1-044e068431bf" />
+
+<img width="1919" height="909" alt="Screenshot 2026-08-09 165317" src="https://github.com/user-attachments/assets/c38ef2ca-d75b-47b6-a917-6fb008cf40ff" />
+
